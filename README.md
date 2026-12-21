@@ -3,7 +3,7 @@
 ![IFC33x - CIFP F. Borja Moll](https://img.shields.io/badge/%20-CIFP_F._Borja_Moll-7897AD?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjUgMjAgOTMgNjMiPjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik0gNSA4MyBMIDI2IDgzIEwgMjYgNTggQSA4IDggMCAwIDEgNDIgNTggTCA0MiA4MyBMIDU4IDgzIEwgNTggNTIgQSA5LjUgOS41IDAgMCAxIDc3IDUyIEwgNzcgODMgTCA5OCA4MyBMIDk4IDUyIEEgMzAuNSAzMC41IDAgMCAwIDQ3LjIgMjkuMiBBIDI5IDI5IDAgMCAwIDUgNTUgWiIvPjwvc3ZnPg==&logoWidth=18) ![Static Badge](https://img.shields.io/badge/DAW-orange?color=orange) ![Static Badge](https://img.shields.io/badge/DWES-202627-red?logo=codeproject&logoColor=white&color=red)
 # Exercicis de Spring Boot i Thymeleaf
 
-60 projectes independents, cadascun amb el seu devcontainer.
+Projectes independents, cadascun amb el seu devcontainer.
 
 ## Com obrir un exercici
 
