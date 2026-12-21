@@ -27,7 +27,7 @@ Dins el Codespace, executa `mvn spring-boot:run`.
 | 10 | [Botiga amb carret (avançat)](exercicis/ex10/) | [![Obre](https://github.com/codespaces/badge.svg)](https://codespaces.new/fxsastref/CodisDWES2627?devcontainer_path=.devcontainer/ex10/devcontainer.json) |
 | 11 | [Portada amb enllaços (fàcil)](exercicis/ex11/) | [![Obre](https://github.com/codespaces/badge.svg)](https://codespaces.new/fxsastref/CodisDWES2627?devcontainer_path=.devcontainer/ex11/devcontainer.json) |
 | 12 | [Parell o senar (fàcil)](exercicis/ex12/) | [![Obre](https://github.com/codespaces/badge.svg)](https://codespaces.new/fxsastref/CodisDWES2627?devcontainer_path=.devcontainer/ex12/devcontainer.json) |
-| 13 | [Fitxa d'un objecte (fàc![El meu gràfic][imatge1]il)](exercicis/ex13/) | [![Obre](https://github.com/codespaces/badge.svg)](https://codespaces.new/fxsastref/CodisDWES2627?devcontainer_path=.devcontainer/ex13/devcontainer.json) |
+| 13 | [Fitxa d'un objecte (fàcil)](exercicis/ex13/) | [![Obre](https://github.com/codespaces/badge.svg)](https://codespaces.new/fxsastref/CodisDWES2627?devcontainer_path=.devcontainer/ex13/devcontainer.json) |
 | 14 | [Recorregut d'un mapa (fàcil)](exercicis/ex14/) | [![Obre](https://github.com/codespaces/badge.svg)](https://codespaces.new/fxsastref/CodisDWES2627?devcontainer_path=.devcontainer/ex14/devcontainer.json) |
 | 15 | [Calculadora (mitjà)](exercicis/ex15/) | [![Obre](https://github.com/codespaces/badge.svg)](https://codespaces.new/fxsastref/CodisDWES2627?devcontainer_path=.devcontainer/ex15/devcontainer.json) |
 | 16 | [Salutació segons l'hora (mitjà)](exercicis/ex16/) | [![Obre](https://github.com/codespaces/badge.svg)](https://codespaces.new/fxsastref/CodisDWES2627?devcontainer_path=.devcontainer/ex16/devcontainer.json) |
