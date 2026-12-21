@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="ca" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Exercici</title></head>
+<body>
+<p th:if="${param.error}">Credencials incorrectes</p>
+<form th:action="@{/login}" method="post">
+  <input name="username"><input type="password" name="password"><button>Entra</button>
+</form>
+</body>
+</html>

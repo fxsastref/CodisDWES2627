@@ -1,0 +1,17 @@
+name: Compila els exercicis
+on: [push, workflow_dispatch]
+jobs:
+  compila:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: maven
+      - run: |
+          for p in exercicis/*/pom.xml; do
+            echo "== $p"
+            mvn -B -q -f "$p" test-compile
+          done

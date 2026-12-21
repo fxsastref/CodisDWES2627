@@ -1,0 +1,29 @@
+{
+  "name": "Exercici 37 - Conversor de tipus",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": true
+    }
+  },
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}/exercicis/ex37",
+  "forwardPorts": [
+    8080
+  ],
+  "portsAttributes": {
+    "8080": {
+      "label": "Spring Boot",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "postCreateCommand": "mvn -B -q compile",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "vmware.vscode-boot-dev-pack"
+      ]
+    }
+  }
+}
