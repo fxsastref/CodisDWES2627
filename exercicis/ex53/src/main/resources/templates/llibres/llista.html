@@ -1,8 +1,0 @@
-<!DOCTYPE html>
-<html lang="ca" xmlns:th="http://www.thymeleaf.org">
-<head><meta charset="UTF-8"><title>Exercici</title></head>
-<body>
-<a th:href="@{/llibres/nou}">Nou</a>
-<p th:each="l : ${llibres}" th:text="${l.titol}"></p>
-</body>
-</html>
